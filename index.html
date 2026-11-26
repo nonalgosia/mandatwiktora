@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zbiórka na mandat Wiktora</title>
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f3f6f5; --card:#ffffff; --ink:#17302b; --muted:#5d716c; --line:#dbe5e2;
+  --accent:#0e8f7c; --accent-ink:#ffffff; --track:#dbe9e6; --warn:#c2410c;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1a18; --card:#162421; --ink:#e6f2ef; --muted:#9bb2ac; --line:#2a3d39;
+    --accent:#2cc4ac; --accent-ink:#06211c; --track:#25403b; --warn:#fb923c;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1a18; --card:#162421; --ink:#e6f2ef; --muted:#9bb2ac; --line:#2a3d39;
+  --accent:#2cc4ac; --accent-ink:#06211c; --track:#25403b; --warn:#fb923c;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Trebuchet MS","Segoe UI",Roboto,Arial,sans-serif}
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.top div{max-width:960px;margin:0 auto;padding:14px 20px;font-weight:700;font-size:1.15rem;color:var(--accent)}
+main{max-width:960px;margin:0 auto;padding:24px 20px 110px;display:grid;gap:24px;grid-template-columns:1fr}
+@media (min-width:820px){main{grid-template-columns:1.6fr 1fr;align-items:start;padding-bottom:48px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 6px}
+.cover{height:170px;border-radius:12px;margin:0 0 18px;display:grid;place-items:center;font-size:4.5rem;background:linear-gradient(135deg,#0e8f7c,#5fd3c0)}
+.org{display:flex;align-items:center;gap:10px;color:var(--muted);margin:0 0 16px}
+.av{width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:700}
+h2{font-size:1.1rem;margin:22px 0 10px}
+p{margin:0 0 12px;max-width:68ch}
+.sum{font-size:2rem;font-weight:700;line-height:1}
+.sum small{font-size:1rem;font-weight:400;color:var(--muted)}
+.bar{height:10px;border-radius:99px;background:var(--track);margin:14px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;width:12.5%;background:var(--accent);border-radius:99px;animation:fill 1.2s ease-out}
+@keyframes fill{from{width:0}}
+@media (prefers-reduced-motion:reduce){.bar i{animation:none}}
+.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:.92rem}
+.btn{display:block;text-align:center;text-decoration:none;background:var(--accent);color:var(--accent-ink);font-weight:700;padding:14px 18px;border-radius:10px;margin-top:18px}
+.btn:hover,.btn:focus-visible{filter:brightness(1.08)}
+.btn:focus-visible,.chip:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.chip{text-align:center;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 0;font-weight:700}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.sup{list-style:none;margin:0;padding:0}
+.sup li{padding:12px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:2px 12px}
+.sup li:first-child{border-top:0}
+.sup b{font-weight:700}
+.sup span{font-weight:700;color:var(--accent)}
+.sup em{grid-column:1/-1;color:var(--muted);font-style:normal;font-size:.95rem}
+.note{color:var(--warn);font-weight:700;font-size:.95rem}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}
+.sticky .btn{margin:0}
+@media (min-width:820px){.sticky{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div>🤝 Zbiórka</div></header>
+<main>
+  <article class="card">
+    <div class="cover" aria-hidden="true">🚓</div>
+    <h1>Pomóżmy Wiktorowi zapłacić mandat</h1>
+    <p class="org"><span class="av">G</span> Organizator: Gosia</p>
+
+    <h2>O co chodzi</h2>
+    <p>Wiktor poczuł się ostatnio kierowcą rajdowym i policja nie podzieliła jego entuzjazmu. Mandat wynosi 800 zł, a Wiktor twierdzi, że „to przecież tylko chwilka”.</p>
+    <p>Zbieramy na ten mandat wspólnie, żeby do końca miesiąca nie musiał jeść samego makaronu. Każda złotówka się liczy, a Wiktor obiecuje jeździć wolniej.</p>
+    <p class="note">Zbiórka kończy się za 2 dni. Termin płatności mandatu nie poczeka.</p>
+
+    <h2>Wpłaty i komentarze</h2>
+    <ul class="sup">
+      <li><b>Ciocia Gosia</b><span>100 zł</span><em>Na początek 100 zł, reszta za Wami! Wiktor, następnym razem zwolnij przy fotoradarze.</em></li>
+    </ul>
+  </article>
+
+  <aside class="card">
+    <div class="sum">100 zł <small>z 800 zł</small></div>
+    <div class="bar" role="progressbar" aria-valuenow="12.5" aria-valuemin="0" aria-valuemax="100" aria-label="Postęp zbiórki"><i></i></div>
+    <div class="meta"><span>12,5% celu</span><span>Wpłat: 1</span></div>
+    <a class="btn" href="https://youtu.be/v7ScGV5128A?is=dQPKhbcNZtdKZ81f" target="_blank" rel="noopener">Wpłać na zbiórkę</a>
+    <div class="chips">
+      <a class="chip" href="https://youtu.be/v7ScGV5128A?is=dQPKhbcNZtdKZ81f" target="_blank" rel="noopener">20 zł</a>
+      <a class="chip" href="https://youtu.be/v7ScGV5128A?is=dQPKhbcNZtdKZ81f" target="_blank" rel="noopener">50 zł</a>
+      <a class="chip" href="https://youtu.be/v7ScGV5128A?is=dQPKhbcNZtdKZ81f" target="_blank" rel="noopener">100 zł</a>
+    </div>
+  </aside>
+</main>
+<div class="sticky"><a class="btn" href="https://youtu.be/v7ScGV5128A?is=dQPKhbcNZtdKZ81f" target="_blank" rel="noopener">Wpłać na zbiórkę</a></div>
+</body>
+</html>
